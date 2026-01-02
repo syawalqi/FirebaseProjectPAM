@@ -1,4 +1,8 @@
 package com.example.firebaseproject.repositori
 
-class ContainerApp {
+import android.app.Application
+
+interface ContainerApp {
+    val repositorySiswa: RepositorySiswa
 }
+
