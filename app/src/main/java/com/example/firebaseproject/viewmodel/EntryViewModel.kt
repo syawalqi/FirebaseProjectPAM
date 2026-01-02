@@ -6,6 +6,7 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import com.example.firebaseproject.modeldata.DetailSiswa
 import com.example.firebaseproject.modeldata.UIStateSiswa
+import com.example.firebaseproject.modeldata.toDataSiswa
 import com.example.firebaseproject.repositori.RepositorySiswa
 
 class EntryViewModel(
